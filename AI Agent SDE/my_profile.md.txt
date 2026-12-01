@@ -1,0 +1,35 @@
+# My Profile – SDE Job Hunter
+
+## Education
+- Degree: B.Tech
+- Branch: Artificial Intelligence and Data Science (AI & DS)
+- College: KL University
+- Graduation Year: 2028
+- Current Status: Student
+
+## Target Career
+- Primary Role: Software Development Engineer (SDE)
+- Target Positions: SDE Intern and Full-time SDE
+- Experience Level: Student / Entry Level
+
+## Technical Skills
+- Programming Language: Java
+- Data Structures and Algorithms: Java
+- Object-Oriented Programming: OOP
+- Computer Science Fundamentals
+
+## Job Preferences
+- Job Roles: SDE Intern, Software Engineer Intern, Software Development Engineer Intern, Graduate Software Engineer, Entry-Level SDE.
+- Job Types: Internship and Full-time
+- Locations: India and Remote
+- Companies: All companies
+- Company Types: MNCs, Product-Based Companies, Startups and IT Companies.
+
+## Important Rules
+- Search ONLY for Software Development Engineer (SDE) opportunities.
+- Include both internships and full-time positions.
+- Prefer opportunities suitable for 2028 graduates.
+- Never restrict searches to a particular company.
+- Never include unrelated job roles.
+- Provide direct application links.
+- Never invent job openings or eligibility details.

@@ -1,0 +1,203 @@
+{
+  "version": "1.0",
+  "description": "Company ATS platform mappings for automated job discovery. Only includes sources with publicly accessible APIs.",
+  "greenhouse": {
+    "base_url": "https://boards-api.greenhouse.io/v1/boards/{board}/jobs",
+    "description": "Greenhouse public API - no auth required, returns JSON",
+    "companies": {
+      "atlassian": "atlassian",
+      "uber": "uber",
+      "stripe": "stripe",
+      "databricks": "databricks",
+      "coinbase": "coinbase",
+      "airbnb": "airbnb",
+      "robinhood": "robinhood",
+      "doordash": "doordash",
+      "snowflake": "snowflake",
+      "mongodb": "mongodb",
+      "hashicorp": "hashicorp",
+      "confluent": "confluent",
+      "cockroachlabs": "cockroachlabs",
+      "planetscale": "planetscale",
+      "temporal": "temporal",
+      "vercel": "vercel",
+      "linear": "linear",
+      "notion": "notion",
+      "figma": "figma",
+      "github": "github",
+      "gitlab": "gitlab"
+    },
+    "params": {
+      "content": true
+    },
+    "rate_limit": {
+      "requests_per_minute": 60
+    }
+  },
+  "lever": {
+    "base_url": "https://api.lever.co/v0/postings/{company}",
+    "description": "Lever public API - no auth required, returns JSON",
+    "companies": {
+      "netflix": "netflix",
+      "spotify": "spotify",
+      "shopify": "shopify",
+      "dropbox": "dropbox",
+      "quora": "quora",
+      "medium": "medium",
+      "eventbrite": "eventbrite",
+      "digitalocean": "digitalocean",
+      "cloudflare": "cloudflare",
+      "discord": "discord",
+      "reddit": "reddit",
+      "pinterest": "pinterest",
+      "twilio": "twilio",
+      "okta": "okta",
+      "zapier": "zapier",
+      "coda": "coda",
+      "miro": "miro",
+      "calendly": "calendly",
+      "loom": "loom",
+      "notion": "notion"
+    },
+    "params": {},
+    "rate_limit": {
+      "requests_per_minute": 60
+    }
+  },
+  "ashby": {
+    "base_url": "https://jobs.ashbyhq.com/api/non-user-graphql",
+    "description": "Ashby GraphQL API - requires POST with query",
+    "companies": {
+      "ripple": "ripple",
+      "cruise": "cruise",
+      "scale": "scaleai",
+      "brex": "brex",
+      "ramp": "ramp",
+      "mercury": "mercury",
+      "modern-treasury": "moderntreasury",
+      "linear": "linear",
+      "vercel": "vercel",
+      "retool": "retool",
+      "cursor": "cursor",
+      "perplexity": "perplexity"
+    },
+    "graphql_query": """
+      query JobBoard($organizationHostedJobsPageName: String!) {
+        jobBoard: jobBoardWithName(organizationHostedJobsPageName: $organizationHostedJobsPageName) {
+          jobPostings(first: 100) {
+            edges {
+              node {
+                id
+                title
+                departmentName
+                locationName
+                employmentType
+                isListed
+                publishedAt
+                applyUrl
+                descriptionHtml
+                descriptionPlainText
+              }
+            }
+          }
+        }
+      }
+    """,
+    "rate_limit": {
+      "requests_per_minute": 30
+    }
+  },
+  "workday_rss": {
+    "description": "Workday RSS feeds - some companies expose public RSS",
+    "companies": {
+      "adobe": "https://adobe.wd1.myworkdayjobs.com/en-US/adobe_careers/rss",
+      "cisco": "https://cisco.wd1.myworkdayjobs.com/en-US/CDGJobSearch/rss",
+      "nvidia": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/rss",
+      "paypal": "https://paypal.wd1.myworkdayjobs.com/en-US/PayPalCareers/rss",
+      "qualcomm": "https://qualcomm.wd1.myworkdayjobs.com/en-US/ExternalCareerSite/rss"
+    },
+    "rate_limit": {
+      "requests_per_minute": 20
+    }
+  },
+  "direct_json": {
+    "description": "Companies with direct JSON job feeds",
+    "companies": {
+      "amazon": {
+        "url": "https://www.amazon.jobs/en/search.json",
+        "params": {
+          "base_query": "software development engineer",
+          "country": "IND",
+          "loc_query": "India",
+          "category[]": ["software-development"]
+        }
+      }
+    },
+    "rate_limit": {
+      "requests_per_minute": 10
+    }
+  },
+  "search_keywords": {
+    "internship": [
+      "software development engineer intern",
+      "sde intern",
+      "software engineer intern",
+      "backend software engineer intern",
+      "java developer intern"
+    ],
+    "fulltime": [
+      "software development engineer",
+      "software engineer",
+      "sde 1",
+      "associate software engineer",
+      "graduate software engineer",
+      "entry-level software engineer"
+    ],
+    "exclude": [
+      "data analyst",
+      "data scientist",
+      "ai engineer",
+      "ml engineer",
+      "machine learning engineer",
+      "devops",
+      "qa engineer",
+      "quality assurance",
+      "test engineer",
+      "frontend developer",
+      "front-end developer",
+      "ui developer",
+      "technical support",
+      "support engineer"
+    ]
+  },
+  "location_filters": {
+    "include": [
+      "india",
+      "bangalore",
+      "bengaluru",
+      "hyderabad",
+      "chennai",
+      "pune",
+      "mumbai",
+      "delhi",
+      "gurugram",
+      "noida",
+      "kolkata",
+      "ahmedabad",
+      "remote",
+      "work from home",
+      "wfh"
+    ],
+    "exclude": [
+      "united states",
+      "usa",
+      "canada",
+      "uk",
+      "london",
+      "germany",
+      "singapore",
+      "australia"
+    ]
+  },
+  "graduation_year": 2028
+}

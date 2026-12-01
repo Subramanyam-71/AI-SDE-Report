@@ -1,0 +1,199 @@
+# JOB SOURCES – SDE JOB HUNTER 2028
+
+## 1. MY SEARCH REQUIREMENTS
+
+- Graduation Year: 2028
+- Target Role: Software Development Engineer (SDE) ONLY
+- Job Types: Internships and Full-time
+- Location: India and Remote
+- Companies: All companies
+- Company Types: MNCs, Product-Based Companies, Startups and IT Companies.
+
+Search for opportunities suitable for 2028 graduates.
+
+---
+
+## 2. OFFICIAL COMPANY CAREER PAGES
+
+Search these companies directly for SDE opportunities.
+
+### Major Product-Based Companies
+
+1. Amazon Jobs
+https://www.amazon.jobs/en/search?base_query=software+development+engineer&country=IND&loc_query=India
+
+2. Microsoft Careers
+https://apply.careers.microsoft.com/careers?start=0&sort_by=solr&filter_profession=software+engineering
+
+3. Google Careers
+https://www.google.com/about/careers/applications/jobs/results/?q=software%20engineer
+
+4. Adobe Careers
+https://careers.adobe.com/us/en/search-results?keywords=software%20engineer
+
+5. Oracle Careers
+https://careers.oracle.com/en/sites/jobsearch
+
+6. IBM Careers
+https://www.ibm.com/in-en/careers/search
+
+7. Salesforce Careers
+https://careers.salesforce.com/en/jobs/
+
+8. Atlassian Careers
+https://www.atlassian.com/company/careers/all-jobs
+
+9. Cisco Careers
+https://jobs.cisco.com/
+
+10. NVIDIA Careers
+https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+
+11. Intel Careers
+https://jobs.intel.com/
+
+12. Qualcomm Careers
+https://careers.qualcomm.com/
+
+13. Walmart Careers
+https://careers.walmart.com/
+
+14. Flipkart Careers
+https://www.flipkartcareers.com/
+
+15. Uber Careers
+https://www.uber.com/us/en/careers/
+
+16. ServiceNow Careers
+https://careers.servicenow.com/
+
+17. PayPal Careers
+https://www.paypal.com/us/webapps/mpp/jobs
+
+18. SAP Careers
+https://jobs.sap.com/
+
+---
+
+## 3. JOB SEARCH PLATFORMS
+
+Search these platforms for additional SDE opportunities.
+
+### LinkedIn
+https://www.linkedin.com/jobs/search/?keywords=Software%20Development%20Engineer&location=India
+
+### Indeed India
+https://in.indeed.com/jobs?q=software+development+engineer&l=India
+
+### Naukri
+https://www.naukri.com/software-development-engineer-jobs
+
+### Wellfound
+https://wellfound.com/jobs
+
+### Unstop
+https://unstop.com/jobs
+
+### Glassdoor
+https://www.glassdoor.co.in/Job/index.htm
+
+---
+
+## 4. SEARCH KEYWORDS
+
+Use these keywords while searching:
+
+### Internship Opportunities
+- Software Development Engineer Intern
+- SDE Intern
+- Software Engineer Intern
+- Backend Software Engineer Intern (only genuine SDE roles)
+- Java Developer Intern (only genuine software development roles)
+
+### Full-Time Opportunities
+- Software Development Engineer
+- Software Engineer
+- SDE 1
+- Associate Software Engineer
+- Graduate Software Engineer
+- Entry-Level Software Engineer
+
+Do not use unrelated job titles to expand the search.
+
+---
+
+## 5. IMPORTANT FILTERING RULES
+
+1. Search for SDE-related software development roles ONLY.
+2. Include both internships and full-time positions.
+3. Prioritize 2028 batch eligibility.
+4. Search all companies, not just the companies listed above.
+5. Include India and remote opportunities.
+6. Prefer newly posted jobs.
+7. Verify the application link is active.
+8. Check graduation year and eligibility from the job description.
+9. Never assume a job accepts 2028 graduates.
+10. Mark uncertain eligibility as NEEDS VERIFICATION.
+11. Exclude unrelated roles such as Data Analyst, Data Scientist, AI Engineer, DevOps, QA, Testing Engineer and Frontend-only Developer.
+12. Never invent job openings or application links.
+
+---
+
+## 6. HOW TO READ THESE WEBSITES
+
+For every website listed above:
+
+1. Open the URL.
+2. Check whether the page is accessible.
+3. Read the available job listings.
+4. Search for relevant SDE internships and full-time roles.
+5. Inspect individual job descriptions.
+6. Check graduation year eligibility.
+7. Collect the official application URL.
+8. Record the posting date and deadline when available.
+
+If a website requires login, blocks access, or cannot be read, report the issue and continue with other accessible sources.
+
+Do not claim to have searched a website if you could not access its listings.
+
+---
+
+## 7. DAILY JOB REPORT
+
+Save the discovered opportunities inside:
+
+Daily_Jobs/
+
+Separate the results into:
+
+- Internship opportunities
+- Full-time opportunities
+
+For every job collect:
+
+1. Company Name
+2. Job Title
+3. Job Type
+4. Location
+5. Graduation Year Eligibility
+6. Required Skills
+7. Experience Required
+8. Posted Date
+9. Application Deadline
+10. Direct Application URL
+11. Source Website
+12. Verification Status
+
+Remove duplicate jobs and maintain previously reported job records.
+
+---
+
+## 8. FINAL OBJECTIVE
+
+My goal is to discover as many genuine SDE internship and full-time opportunities as possible before graduating in 2028.
+
+Search broadly across companies and job platforms.
+
+Prioritize accuracy, fresh openings, genuine application links and 2028 batch eligibility.
+
+The provided URLs are starting points for searching, not a guarantee that every website can be accessed automatically.
