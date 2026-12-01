@@ -1,7 +1,7 @@
 {
   "smtp_server": "smtp.gmail.com",
   "smtp_port": 587,
-  "sender_email": "your-email@gmail.com",
-  "recipient_email": "your-email@gmail.com",
-  "enabled": false
+  "sender_email": "subbusetty4@gmail.com",
+  "recipient_email": "subbusetty4@gmail.com",
+  "enabled": true
 }
