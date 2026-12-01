@@ -122,11 +122,31 @@ def is_internship(title: str, description: str) -> bool:
     text = f"{title} {description}".lower()
     return any(kw in text for kw in ['intern', 'internship', 'student program', 'summer intern'])
 
-
 def is_excluded_role(title: str, description: str) -> bool:
-    """Check if job is an excluded role."""
-    text = f"{title} {description}".lower()
-    return any(excl in text for excl in EXCLUDED_ROLES)
+    """Allow only SDE related roles."""
+
+    title = title.lower()
+
+    allowed_roles = [
+        "software engineer",
+        "software development engineer",
+        "sde",
+        "backend engineer",
+        "backend developer",
+        "software developer",
+        "associate software engineer",
+        "graduate software engineer",
+        "java developer",
+        "full stack engineer",
+        "fullstack engineer",
+        "intern"
+    ]
+
+    if any(role in title for role in allowed_roles):
+        return False
+
+    return True
+
 
 
 def is_india_or_remote(title: str, description: str, location: str) -> bool:
@@ -272,6 +292,9 @@ class JobDiscovery:
                 # Check eligibility
                 is_2028, eligibility_note = check_2028_eligibility(description)
 
+                if not is_2028:
+                    continue
+
                 jobs.append({
                     "company": company.title(),
                     "title": title,
@@ -330,6 +353,9 @@ class JobDiscovery:
 
                 # Check eligibility
                 is_2028, eligibility_note = check_2028_eligibility(description)
+
+                if not is_2028:
+                    continue
 
                 jobs.append({
                     "company": company.title(),
@@ -398,7 +424,8 @@ class JobDiscovery:
 
                 # Check eligibility
                 is_2028, eligibility_note = check_2028_eligibility(description)
-
+                if not is_2028:
+                    continue
                 jobs.append({
                     "company": company.title(),
                     "title": title,
@@ -450,7 +477,8 @@ class JobDiscovery:
 
                 # Check eligibility
                 is_2028, eligibility_note = check_2028_eligibility(description)
-
+                if not is_2028:
+                    continue
                 # Parse posted date
                 posted_date = datetime.now().strftime('%Y-%m-%d')
                 if hasattr(entry, "published_parsed") and entry.published_parsed:
