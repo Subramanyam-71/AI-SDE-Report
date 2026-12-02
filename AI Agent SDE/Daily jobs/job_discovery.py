@@ -292,8 +292,7 @@ class JobDiscovery:
                 # Check eligibility
                 is_2028, eligibility_note = check_2028_eligibility(description)
 
-                if not is_2028:
-                    continue
+                
 
                 jobs.append({
                     "company": company.title(),
@@ -354,8 +353,7 @@ class JobDiscovery:
                 # Check eligibility
                 is_2028, eligibility_note = check_2028_eligibility(description)
 
-                if not is_2028:
-                    continue
+               
 
                 jobs.append({
                     "company": company.title(),
@@ -424,8 +422,7 @@ class JobDiscovery:
 
                 # Check eligibility
                 is_2028, eligibility_note = check_2028_eligibility(description)
-                if not is_2028:
-                    continue
+                
                 jobs.append({
                     "company": company.title(),
                     "title": title,
@@ -477,8 +474,7 @@ class JobDiscovery:
 
                 # Check eligibility
                 is_2028, eligibility_note = check_2028_eligibility(description)
-                if not is_2028:
-                    continue
+              
                 # Parse posted date
                 posted_date = datetime.now().strftime('%Y-%m-%d')
                 if hasattr(entry, "published_parsed") and entry.published_parsed:
