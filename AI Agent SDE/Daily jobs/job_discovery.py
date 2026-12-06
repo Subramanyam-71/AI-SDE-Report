@@ -152,6 +152,8 @@ def is_india_or_remote(title: str, description: str, location: str) -> bool:
     blocked_locations = [
         "united states",
         "usa",
+        "us-remote",
+        "us remote",
         "canada",
         "uk",
         "london",
@@ -165,10 +167,10 @@ def is_india_or_remote(title: str, description: str, location: str) -> bool:
             return False
 
     # Check for India locations
-    for loc in INDIA_LOCATIONS:
-        if loc in text:
-            return True
-
+   for loc in INDIA_LOCATIONS:
+       if loc in location.lower():
+           return True
+           
     # Check for remote-friendly
     if 'remote' in text and ('india' in text or 'asia' in text or 'apac' in text):
         return True
