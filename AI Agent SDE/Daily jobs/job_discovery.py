@@ -128,7 +128,7 @@ def is_excluded_role(title: str, description: str) -> bool:
     title = title.lower()
 
     allowed_roles = [
-        allowed_roles = 
+       
     "software engineer",
     "software development engineer",
     "sde",
