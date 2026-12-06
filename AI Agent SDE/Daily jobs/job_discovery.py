@@ -166,21 +166,16 @@ def is_india_or_remote(title: str, description: str, location: str) -> bool:
         if country in text:
             return False
 
-    # Check for India locations
-   for loc in INDIA_LOCATIONS:
-       if loc in location.lower():
-           return True
-           
-    # Check for remote-friendly
-    if 'remote' in text and ('india' in text or 'asia' in text or 'apac' in text):
-        return True
-
-    # If location is explicitly India
     location_lower = location.lower()
 
     for loc in INDIA_LOCATIONS:
         if loc in location_lower:
             return True
+
+    if "remote" in location_lower and (
+        "india" in text or "apac" in text or "asia" in text
+    ):
+        return True
 
     return False
 
