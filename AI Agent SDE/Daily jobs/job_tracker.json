@@ -1,11 +1,12 @@
 {
-  "version": "1.0",
-  "last_updated": "2026-12-01",
+  "version": "2.0",
+  "last_updated": "",
   "seen_jobs": [],
   "statistics": {
-    "total_processed": 2,
-    "total_internships": 2,
+    "total_processed": 0,
+    "total_internships": 0,
     "total_fulltime": 0,
-    "duplicates_removed": 0
+    "duplicates_removed": 0,
+    "last_run": null
   }
 }
