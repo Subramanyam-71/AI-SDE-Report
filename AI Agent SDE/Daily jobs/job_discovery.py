@@ -128,18 +128,16 @@ def is_excluded_role(title: str, description: str) -> bool:
     title = title.lower()
 
     allowed_roles = [
-        "software engineer",
-        "software development engineer",
-        "sde",
-        "backend engineer",
-        "backend developer",
-        "software developer",
-        "associate software engineer",
-        "graduate software engineer",
-        "java developer",
-        "full stack engineer",
-        "fullstack engineer",
-        "intern"
+        allowed_roles = 
+    "software engineer",
+    "software development engineer",
+    "sde",
+    "sde 1",
+    "associate software engineer",
+    "graduate software engineer",
+    "software engineer intern",
+    "sde intern"
+
     ]
 
     if any(role in title for role in allowed_roles):
@@ -152,6 +150,21 @@ def is_excluded_role(title: str, description: str) -> bool:
 def is_india_or_remote(title: str, description: str, location: str) -> bool:
     """Check if job is India-based or remote."""
     text = f"{title} {description} {location}".lower()
+
+    blocked_locations = [
+    "united states",
+    "usa",
+    "canada",
+    "uk",
+    "london",
+    "germany",
+    "singapore",
+    "australia"
+]
+
+for country in blocked_locations:
+    if country in text:
+        return False
 
     # Check for India locations
     for loc in INDIA_LOCATIONS:
