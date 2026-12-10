@@ -7,7 +7,13 @@
     "companies": {
       "atlassian": "atlassian",
       "uber": "uber",
-    
+      "airbnb": "airbnb",
+      "databricks": "databricks",
+      "snowflake": "snowflake",
+      "mongodb": "mongodb",
+      "confluent": "confluent",
+      "github": "github",
+      "gitlab": "gitlab"
     }
   },
 
@@ -16,7 +22,12 @@
     "companies": {
       "netflix": "netflix",
       "spotify": "spotify",
-      "shopify": "shopify"
+      "shopify": "shopify",
+       "cloudflare": "cloudflare",
+      "digitalocean": "digitalocean",
+      "twilio": "twilio",
+      "reddit": "reddit",
+      "pinterest": "pinterest"
     }
   },
 
