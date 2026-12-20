@@ -66,7 +66,7 @@ EXCLUDED_ROLES = [
 ]
 TARGET_GRAD_YEAR = 2028
 TARGET_SKILLS = ['java', 'dsa', 'data structure', 'algorithm', 'oop', 'object oriented', 'python', 'cpp', 'c++']
-INDIA_LOCATIONS = ['india', 'bangalore', 'bengaluru', 'hyderabad', 'chennai', 'pune', 'mumbai', 'delhi', 'gurugram', 'noida', 'remote', 'work from home']
+INDIA_LOCATIONS = ['india', 'bangalore', 'bengaluru', 'hyderabad', 'chennai', 'pune', 'mumbai', 'delhi', 'gurugram', 'noida', 'kolkata', 'ahmedabad']
 
 
 def load_sources() -> Dict:
