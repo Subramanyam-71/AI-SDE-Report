@@ -1,56 +1,131 @@
 {
-  "version": "1.0",
-  "description": "Job discovery sources",
-
+  "version": "1.1",
+  "description": "Public ATS feeds for MNC and product companies. Every returned job must still pass the India location and SDE title filters in job_discovery.py.",
   "greenhouse": {
     "base_url": "https://boards-api.greenhouse.io/v1/boards/{board}/jobs",
     "companies": {
-      "atlassian": "atlassian",
-      "uber": "uber",
-      "airbnb": "airbnb",
-      "databricks": "databricks",
-      "snowflake": "snowflake",
-      "mongodb": "mongodb",
-      "confluent": "confluent",
-      "github": "github",
-      "gitlab": "gitlab"
-    }
+      "Atlassian": "atlassian",
+      "Uber": "uber",
+      "Airbnb": "airbnb",
+      "Databricks": "databricks",
+      "Snowflake": "snowflake",
+      "MongoDB": "mongodb",
+      "Confluent": "confluent",
+      "GitHub": "github",
+      "GitLab": "gitlab",
+      "Stripe": "stripe",
+      "Coinbase": "coinbase",
+      "Robinhood": "robinhood",
+      "DoorDash": "doordash",
+      "HashiCorp": "hashicorp",
+      "Vercel": "vercel",
+      "Figma": "figma",
+      "Notion": "notion",
+      "Cloudflare": "cloudflare",
+      "Reddit": "reddit",
+      "Pinterest": "pinterest"
+    },
+    "params": {"content": true}
   },
-
   "lever": {
     "base_url": "https://api.lever.co/v0/postings/{company}",
     "companies": {
-      "netflix": "netflix",
-      "spotify": "spotify",
-      "shopify": "shopify",
-       "cloudflare": "cloudflare",
-      "digitalocean": "digitalocean",
-      "twilio": "twilio",
-      "reddit": "reddit",
-      "pinterest": "pinterest"
+      "Netflix": "netflix",
+      "Spotify": "spotify",
+      "Shopify": "shopify",
+      "Dropbox": "dropbox",
+      "DigitalOcean": "digitalocean",
+      "Twilio": "twilio",
+      "Okta": "okta",
+      "Coda": "coda",
+      "Miro": "miro",
+      "Calendly": "calendly"
     }
   },
-
+  "ashby": {
+    "base_url": "https://jobs.ashbyhq.com/api/non-user-graphql",
+    "companies": {
+      "Rippling": "rippling",
+      "Scale AI": "scaleai",
+      "Brex": "brex",
+      "Ramp": "ramp",
+      "Mercury": "mercury",
+      "Retool": "retool",
+      "Perplexity": "perplexity"
+    },
+    "graphql_query": "query JobBoard($organizationHostedJobsPageName: String!) { jobBoard: jobBoardWithName(organizationHostedJobsPageName: $organizationHostedJobsPageName) { jobPostings(first: 100) { edges { node { id title departmentName locationName employmentType isListed publishedAt applyUrl descriptionPlainText } } } } }"
+  },
+  "workday_rss": {
+    "companies": {
+      "Adobe": "https://adobe.wd1.myworkdayjobs.com/en-US/adobe_careers/rss",
+      "Cisco": "https://cisco.wd1.myworkdayjobs.com/en-US/CDGJobSearch/rss",
+      "NVIDIA": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/rss",
+      "PayPal": "https://paypal.wd1.myworkdayjobs.com/en-US/PayPalCareers/rss",
+      "Qualcomm": "https://qualcomm.wd1.myworkdayjobs.com/en-US/ExternalCareerSite/rss"
+    }
+  },
+  "direct_json": {
+    "companies": {
+      "Amazon": {
+        "url": "https://www.amazon.jobs/en/search.json",
+        "params": {"base_query": "software development engineer", "country": "IND", "loc_query": "India", "category[]": ["software-development"]}
+      }
+    }
+  },
+  "company_watchlist": {
+    "description": "Companies to include in a broader India SDE search. These URLs are career pages, not API feeds; job_discovery.py must gain the matching connector before they are automatically searched.",
+    "companies": {
+      "Google": "https://www.google.com/about/careers/applications/",
+      "Microsoft": "https://jobs.careers.microsoft.com/global/en/search",
+      "HCLTech": "https://www.hcltech.com/careers",
+      "Dell Technologies": "https://jobs.dell.com/",
+      "IBM": "https://www.ibm.com/careers/search",
+      "Oracle": "https://careers.oracle.com/",
+      "Intel": "https://jobs.intel.com/",
+      "Samsung": "https://www.samsung.com/in/about-us/careers/",
+      "Walmart Global Tech India": "https://careers.walmart.com/",
+      "Flipkart": "https://www.flipkartcareers.com/",
+      "PhonePe": "https://www.phonepe.com/careers/",
+      "Razorpay": "https://razorpay.com/jobs/",
+      "Swiggy": "https://careers.swiggy.com/",
+      "Meesho": "https://www.meesho.io/jobs",
+      "Paytm": "https://paytm.com/careers/",
+      "Zoho": "https://www.zoho.com/careers/",
+      "Freshworks": "https://www.freshworks.com/company/careers/",
+      "Salesforce": "https://careers.salesforce.com/",
+      "ServiceNow": "https://careers.servicenow.com/",
+      "Wipro": "https://careers.wipro.com/",
+      "TCS": "https://www.tcs.com/careers",
+      "Infosys": "https://www.infosys.com/careers/",
+      "Cognizant": "https://careers.cognizant.com/",
+      "Accenture": "https://www.accenture.com/in-en/careers",
+      "Capgemini": "https://www.capgemini.com/careers/",
+      "LTIMindtree": "https://www.ltimindtree.com/careers/",
+      "Tech Mahindra": "https://www.techmahindra.com/careers/",
+      "DXC Technology": "https://careers.dxc.com/",
+      "Cisco": "https://jobs.cisco.com/",
+      "NVIDIA": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+      "Adobe": "https://careers.adobe.com/",
+      "Qualcomm": "https://careers.qualcomm.com/",
+      "PayPal": "https://careers.pypl.com/",
+      "JPMorgan Chase": "https://careers.jpmorgan.com/",
+      "Goldman Sachs": "https://www.goldmansachs.com/careers/",
+      "Morgan Stanley": "https://www.morganstanley.com/people-opportunities/students-graduates",
+      "Visa": "https://corporate.visa.com/en/careers.html",
+      "Mastercard": "https://careers.mastercard.com/",
+      "Intuit": "https://careers.intuit.com/",
+      "SAP": "https://jobs.sap.com/",
+      "Ericsson": "https://www.ericsson.com/en/careers"
+    }
+  },
   "search_keywords": {
-    "internship": [
-      "software development engineer intern",
-      "sde intern"
-    ],
-    "fulltime": [
-      "software development engineer",
-      "software engineer",
-      "sde 1"
-    ]
+    "internship": ["software development engineer intern", "sde intern", "software engineer intern", "backend software engineer intern"],
+    "fulltime": ["software development engineer", "software engineer", "sde 1", "associate software engineer", "graduate software engineer"],
+    "exclude": ["data analyst", "data scientist", "ai engineer", "ml engineer", "devops", "qa engineer", "quality assurance", "test engineer", "frontend developer", "technical support"]
   },
-
   "location_filters": {
-    "include": [
-      "india",
-      "hyderabad",
-      "bangalore",
-      "remote"
-    ]
+    "include": ["India", "Bengaluru", "Bangalore", "Hyderabad", "Chennai", "Pune", "Mumbai", "Delhi", "Gurugram", "Noida", "Kolkata", "Ahmedabad"],
+    "remote_rule": "Accept remote only when the structured ATS location explicitly includes India. Reject missing or foreign locations."
   },
-
   "graduation_year": 2028
 }
