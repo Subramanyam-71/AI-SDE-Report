@@ -143,42 +143,23 @@ def is_excluded_role(title: str, description: str) -> bool:
 
     return True
 
-
 def is_india_or_remote(title: str, description: str, location: str) -> bool:
-    """Check if job is India-based or remote."""
-
-    text = f"{title} {description} {location}".lower()
-
-    blocked_locations = [
-        "united states",
-        "usa",
-        "us-remote",
-        "us remote",
-        "canada",
-        "uk",
-        "london",
-        "germany",
-        "singapore",
-        "australia"
-    ]
-
-    for country in blocked_locations:
-        if country in text:
-            return False
-
-    location_lower = location.lower()
-
-    for loc in INDIA_LOCATIONS:
-        if loc in location_lower:
-            return True
-
-    if "remote" in location_lower and (
-        "india" in text or "apac" in text or "asia" in text
-    ):
+    """Accept only listings whose structured ATS location identifies India."""
+    location_lower = (location or '').strip().lower()
+    if not location_lower:
+        return False
+    if re.search(r'\b(india|bharat)\b', location_lower):
         return True
-
-    return False
-
+    foreign_markers = [
+        'united states', 'usa', 'canada', 'united kingdom', 'uk', 'london',
+        'germany', 'singapore', 'australia', 'ireland', 'france',
+        'netherlands', 'poland', 'japan', 'china', 'brazil'
+    ]
+    if any(re.search(rf'\b{re.escape(country)}\b', location_lower) for country in foreign_markers):
+        return False
+    india_cities = ['bangalore', 'bengaluru', 'hyderabad', 'chennai', 'pune',
+                    'mumbai', 'delhi', 'gurugram', 'noida', 'kolkata', 'ahmedabad']
+    return any(re.search(rf'\b{re.escape(city)}\b', location_lower) for city in india_cities)
 
 def check_2028_eligibility(description: str) -> Tuple[bool, str]:
     """Check if job mentions 2028 graduation year eligibility."""
